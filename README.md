@@ -13,7 +13,7 @@ The call: Dec 3 crashed ~11% to an intraday low near $50,700 on quantum-encrypti
 
 ```sh
 mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (266 characters)
+MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (274 characters)
 ```
 
 Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox

@@ -6,12 +6,14 @@
 // for 21:00 WIB (14:00 UTC) on 5 December 2026, plus the reasoning behind
 // that number.
 //
-// Forecast (266/280 chars), grounded in the Dec 3 tape: BTC crashed ~11%
+// Forecast (274/280 chars), grounded in the Dec 3 tape, refreshed post-open
+// Dec 3 19:35 PST: BTC ~$52,500 (CoinGecko), -11.4% in 24h. Dec 3 crashed
 // to an intraday low near $50,700 on quantum-encryption fears (NSA /
 // Cloudflare warnings), flushing $2.01B in liquidations ($1.91B longs),
-// then bounced to ~$53,500. RSI near 17 marks an oversold washout, not a
-// trend break; the broken $55,150 level (Nov 21 low) is now resistance,
-// so the grind stalls just under it while the headlines linger.
+// then bounced to ~$53,500 before fading to ~$52,500. RSI near 17 marks an
+// oversold washout, not a trend break; the broken $55,150 level (Nov 21 low)
+// is now resistance, so the grind stalls just under it while the headlines
+// linger.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -19,7 +21,7 @@ import { join } from "node:path";
 // The entry text itself. Do not edit without re-checking the gate:
 // 1..280 characters, not only whitespace.
 const TEXT =
-  "Bitcoin: $54,800 at 21:00 WIB Dec 5. Dec 3 flushed $2.01B in liquidations, bottomed at $50,700, then bounced to $53,500 — an RSI ~17 washout. Expect a grind toward broken $55,150 support, stalling just under it as quantum fears linger. Risk: fresh fear retests $50k.";
+  "Bitcoin: $54,800 at 21:00 WIB Dec 5. Dec 3 flushed $2.01B in liquidations, bottomed at $50,700, bounced to $53,500, now $52,500 — an RSI ~17 washout. Expect a grind toward broken $55,150 support, stalling just under it as quantum fears linger. Risk: fresh fear retests $50k.";
 
 const LIMIT = 280;
 
